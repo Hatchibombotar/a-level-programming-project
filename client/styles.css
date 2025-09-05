@@ -1,0 +1,291 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100svh;
+    margin: 0;
+}
+
+* {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+#joinGameScreen, #waitingScreen, #endScreen {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-top: 20vh;
+}
+
+.buttonRow {
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+    margin-top: 8px;
+}
+
+#joinGameScreen input {
+    display: block;
+    margin-top: 2px;
+    margin-bottom: 2px;
+}
+
+#joinGameScreen h1 {
+    margin-bottom: 0;
+}
+
+button, input {
+    padding: 4px 8px;
+    border-radius: 8px;
+    border: 2px black solid;
+}
+
+button {
+    cursor: pointer;
+}
+
+.hidden {
+    display: none !important;
+}
+
+#playerList {
+    margin: 0;
+    padding: 0;
+}
+
+#waitingScreen p {
+    margin: 8px 0;
+}
+
+#waitingScreen .buttonRow {
+    margin-top: 16px;
+}
+
+#joinGameErrorText, #waitingScreenErrorText {
+    color: red;
+}
+
+#selectedCards, #handCards {
+    margin: 16px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 152px;
+    flex-wrap: wrap;
+}
+
+#selectedCards {
+    margin: 0;
+}
+
+button:disabled {
+    cursor: not-allowed;
+}
+
+#handCards.disabled {
+    cursor: not-allowed;
+}
+
+#handCards.disabled > div {
+    opacity: 0.5;
+    pointer-events: none;
+}
+.card {
+    height: 120px;
+    width: 80px;
+    border: 2px black solid;
+    border-radius: 8px;
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    box-shadow: inset 0px 0px 0px 6px #ffffff, inset 0px 0px 0px 10px #e4e4e7;
+
+    position: relative;
+
+    user-select: none;
+}
+
+.card .rankIcon {
+    font-size: 64px;
+    margin: 0;
+    padding: 0;
+    font-weight: 800;
+}
+
+.card.redCard {
+    color: #da0303;
+}
+
+.card .suitIcon {
+    position: absolute;
+
+    margin: 0;
+    padding: 0;
+    font-weight: 800;
+    font-size: 28px;
+}
+
+.card .suitIcon.top {
+    top: -4px;
+    left: 4px;
+}
+.card .suitIcon.bottom {
+    bottom: -4px;
+    right: 4px;
+    rotate: 180deg;
+}
+
+#playScreen {
+    margin-top: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.inGamePlayerListContainer {
+    position: absolute;
+    right: 24px;
+    top: 75px;
+}
+
+.inGamePlayerListContainer p {
+    margin: 8px 0;
+}
+
+#inGamePlayerList {
+    margin: 0;
+    padding: 0;
+    text-align: left;
+    min-width: 100px;
+}
+
+#inGamePlayerList li.myTurn {
+    font-weight: 900;
+    color: black;
+}
+
+#inGamePlayerList li {
+    color: #757575;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 10px;
+    margin: 6px 0;
+}
+
+#inGamePlayerList li .cardCount {
+    height: 33px;
+    width: 23px;
+    border: 2px black solid;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #eee;
+    color: black;
+}
+
+.mainContent {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 48px;
+}
+
+.mainContent > div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.mainContent .buttonRow {
+    padding-top: 8px;
+    margin-top: auto;
+}
+
+#playerTurnText {
+    height: 18px;
+}
+
+#inGameStatusText {
+    margin: 0;
+    height: 18px;
+}
+
+.cardPreview {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 26px;
+}
+
+#tableCardsPreview, #justPlacedCardPreview {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.placedCard {
+    height: 31px;
+    width: 23px;
+    border: 2px black solid;
+    border-radius: 6px;
+    box-shadow: inset 0px 0px 0px 2px #fff;
+    background-color: #dc223d;
+    background-image: url("/assets/pattern_0011.png");
+    background-repeat: repeat;
+    background-size: 32px;
+    user-select: none;
+    margin-right: -18px;
+}
+
+#playerTurnText {
+    text-align: left;
+}
+
+#endScreen h2 {
+    margin-bottom: 0;
+}
+
+.topLeft {
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.topRight {
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+
+.topLeft, .topRight {
+    margin: 16px;
+}
+
+.topBar {
+    width: 95vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#tableCardsPreview {
+    display: flex;
+    max-width: 300px;
+    flex-wrap: wrap;
+    row-gap: 4px;
+    justify-content: flex-start;
+}
+
+#placeNextText {
+    margin: 4px 0;
+}

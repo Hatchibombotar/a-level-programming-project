@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cheat</title>
+    <link rel="stylesheet" type="text/css" href="styles.css" />
+    <link rel="icon" href="/images/favicon.ico">
+</head>
+<body>
+    <div id="joinGameScreen" class="">
+        <h1>Cheat</h1>
+
+        <div class="mainContent">
+            <div>
+                <p>Join a Game</p>
+                <input id="nameEntryForJoin" spellcheck="false" type="text" placeholder="Username">
+                <input id="gameCodeEntry" spellcheck="false" type="text" placeholder="Game Code">
+                <div class="buttonRow">
+                    <button id="joinRoom">Join Room</button>
+                </div>
+            </div>
+            <div>
+                <p>Create a Game</p>
+                <input id="nameEntryForCreate" spellcheck="false" type="text" placeholder="Username">
+                <div class="buttonRow">
+                    <button id="createRoom">Create Room</button>
+                </div>
+            </div>
+        </div>
+        
+        <p id="joinGameErrorText" class="hidden"></p>
+    </div>
+    <div id="waitingScreen" class="hidden">
+        <p>
+            Room Code:
+            <span id="roomCodeText"></span>
+        </p>
+        <p>Players:</p>
+        <ul id="playerList">
+        </ul>
+        <div class="buttonRow">
+            <button id="startGame">Start Game</button>
+            <button id="waitingScreenExit">Exit</button>
+        </div>
+        <p id="waitingScreenErrorText" class="hidden"></p>
+    </div>
+    <div id="playScreen" class="hidden">
+        <div class="topLeft">
+            <div id="tableCardsPreview"></div>
+            <p id="playerTurnText">Your Turn</p>
+        </div>
+        <div class="topBar">
+            <div class="cardPreview">
+                <p id="justPlacedText"></p>
+                <div id="justPlacedCardPreview"></div>
+            </div>
+        </div>
+        <div class="topRight">
+            <button id="playScreenExit">Exit</button>
+        </div>
+        <div class="inGamePlayerListContainer">
+            <p>Players:</p>
+            <ul id="inGamePlayerList">
+            </ul>
+        </div>
+
+        <p id="placeNextText">Place Next: X</p>
+        <p id="inGameStatusText"></p>
+        <div id="selectedCards"></div>
+        <div class="buttonRow">
+            <button id="endTurn">Place Cards</button>
+            <button id="cheat">Cheat!</button>
+        </div>
+        <div id="handCards"></div>
+    </div>
+    <div id="endScreen" class="hidden">
+        <h2>Game Over</h2>
+        <p id="gameOverText"></p>
+        
+        <div class="buttonRow">
+            <button class="hidden" id="playAgain">Play Again</button>
+            <button id="endScreenExit">Exit</button>
+        </div>
+    </div>
+    <script src="index.js" type="module"></script>
+</body>
+</html>
